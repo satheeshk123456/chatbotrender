@@ -1,6 +1,11 @@
 fastapi
 uvicorn
-tensorflow
+motor
+passlib[bcrypt]
+python-dotenv
+pydantic[email]
+python-jose[cryptography]
+PyJWT
 scikit-learn==1.6.1
 python-multipart
-pydantic
+tensorflow-cpu==2.15.0
